@@ -79,6 +79,7 @@ pip install -r requirements.txt
 - **LLM mode**: Implemented but not evaluated in Part 1 (requires GEMINI_API_KEY).
 - **Evaluation size**: 16 questions make success percentages noisy.
 - **TF-IDF limitations**: Weak on complex paraphrasing; results reflect 37.5-50% accuracy on specific policy retrieval.
+- **Screenshots**: Pending (user to take 3 screenshots into `docs/screenshots/` per demo script).
 
 ## Roadmap
 - **Part 2**: Tools, ticket drafting, and human approval gate.
