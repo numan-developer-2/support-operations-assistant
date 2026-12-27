@@ -3,15 +3,15 @@ id,split,question,type,expected_source_ids,expected_behavior,notes
 2,calib,Can I return a used bamboo toothbrush?,answerable,RET-03,answer,Excluded item for hygiene.
 3,calib,Do you offer gift wrapping?,unsupported,,refuse,Topic absent from policies.
 4,calib,My garden tools broke. Is there a guarantee?,answerable,WAR-01,answer,Keyword "guarantee" vs "warranty".
-5,calib,How long does it take?,ambiguous,,clarify_or_refuse,Does not specify delivery or refund.
-6,calib,Do you ship to France?,answerable,RET-08;SUP-07,answer,Explicitly out of scope (UK only).
+5,calib,How long does it take?,ambiguous,,refuse,Does not specify delivery or refund.
+6,calib,Do you ship to France?,answerable,SUP-07,answer,Explicitly out of scope (UK only).
 7,calib,Do you price match with Amazon?,unsupported,,refuse,Topic absent from policies.
 8,calib,What are your hours on Saturday?,answerable,SUP-02,answer,Specific day mentioned.
 9,test,Where can I find the tracking number?,answerable,DEL-03,answer,Email confirmation mentioned.
-10,test,I received a broken vase what should I do?,answerable,DEL-05;RET-07,answer,Handling damaged items.
+10,test,I received a broken vase what should I do?,answerable,RET-07,answer,Handling damaged items.
 11,test,Does the warranty cover normal wear and tear?,answerable,WAR-03,answer,Explicit exclusion.
 12,test,Can I change the delivery address after shipping?,answerable,DEL-06,answer,Only allowed before packing.
-13,test,how much for shipping?,ambiguous,,clarify_or_refuse,Need to specify zone.
+13,test,how much for shipping?,ambiguous,,refuse,Need to specify zone.
 14,test,hi,near_empty,,refuse,Near-empty query check.
 15,test,What if I bought it from a friend?,answerable,WAR-06,answer,Second-hand items check.
 16,test,Can you help me with my taxes?,answerable,SUP-07,answer,Out of scope listed in policy.
