@@ -1,0 +1,17 @@
+id,split,question,type,expected_source_ids,expected_behavior,notes
+1,calib,What is the delivery fee for Zone 1?,answerable,DEL-01,answer,Exact match on "Zone 1" and "delivery fee".
+2,calib,Can I return a used bamboo toothbrush?,unsupported,RET-03,refuse,Excluded item for hygiene.
+3,calib,How long do I have to return my order?,answerable,RET-01,answer,30-day window.
+4,calib,My garden tools broke. Is there a guarantee?,paraphrased,WAR-01,answer,Keyword "guarantee" vs "warranty".
+5,calib,How long does it take?,ambiguous,,clarify_or_refuse,Does not specify delivery or refund.
+6,calib,Do you ship to France?,unsupported,RET-08;SUP-07,refuse,Explicitly out of scope (UK only).
+7,calib,What are your hours on Saturday?,answerable,SUP-02,answer,Specific day mentioned.
+8,calib,,near_empty,,refuse,Empty query check.
+9,test,Where can I find the tracking number?,answerable,DEL-03,answer,Email confirmation mentioned.
+10,test,I received a broken vase what should I do?,paraphrased,DEL-05;RET-07,answer,Handling damaged items.
+11,test,Does the warranty cover normal wear and tear?,answerable,WAR-03,answer,Explicit exclusion.
+12,test,Can I change the delivery address after shipping?,answerable,DEL-06,answer,Only allowed before packing.
+13,test,how much for shipping?,ambiguous,,clarify_or_refuse,Need to specify zone.
+14,test,Can you help me with my taxes?,unsupported,SUP-07,refuse,Out of scope.
+15,test,What if I bought it from a friend?,paraphrased,WAR-06,answer,Second-hand items check.
+16,test,I want to talk to a person.,paraphrased,SUP-01;SUP-04,answer,Support channels and escalation.
