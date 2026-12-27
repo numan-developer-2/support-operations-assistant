@@ -1,8 +1,13 @@
 import csv
 import json
 import time
+import sys
 from pathlib import Path
-from src.config import POLICIES_DIR, REPORTS_DIR, OUTPUTS_DIR
+
+# Fix path to allow running from root
+sys.path.append(str(Path(__file__).parent.parent))
+
+from src.config import POLICIES_DIR, REPORTS_DIR, ROOT_DIR
 from src.policy_store import load_policies
 from src.retriever import Retriever
 from src.policy_qa import PolicyQA
