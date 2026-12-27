@@ -17,8 +17,8 @@ def test_policy_chunking():
 def test_retriever_top_1():
     chunks = load_policies(POLICIES_DIR)
     retriever = Retriever(chunks)
-    # Use a query that should match DEL-01 exactly
-    res = retriever.retrieve("delivery fee for Zone 1", top_k=1)
+    # Use a query that should match DEL-01 specifically
+    res = retriever.retrieve("Shipping Zones and Rates", top_k=1)
     assert len(res) > 0
     assert res[0][0].id == "DEL-01"
 

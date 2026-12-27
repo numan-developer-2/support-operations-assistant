@@ -19,7 +19,7 @@ REPORTS_DIR.mkdir(parents=True, exist_ok=True)
 # App Config
 ANSWER_MODE = os.getenv("ANSWER_MODE", "extractive")
 TOP_K = 3
-THRESHOLD = 0.2  # Initial value, will be calibrated
+THRESHOLD = 0.16  # Calibrated: separates 0.1553 (unsupported) and 0.1716 (answerable)
 TIMEOUT_MS = 10000
 MAX_RETRIES = 1
 

@@ -1,0 +1,178 @@
+[
+  {
+    "id": "1",
+    "question": "What is the delivery fee for Zone 1?",
+    "split": "calib",
+    "expected_behavior": "answer",
+    "actual_behavior": "answer",
+    "expected_sources": "DEL-01",
+    "actual_sources": "DEL-02",
+    "success": false,
+    "response_time_ms": 2.1648406982421875
+  },
+  {
+    "id": "2",
+    "question": "Can I return a used bamboo toothbrush?",
+    "split": "calib",
+    "expected_behavior": "answer",
+    "actual_behavior": "answer",
+    "expected_sources": "RET-03",
+    "actual_sources": "RET-05",
+    "success": false,
+    "response_time_ms": 2.068758010864258
+  },
+  {
+    "id": "3",
+    "question": "Do you offer gift wrapping?",
+    "split": "calib",
+    "expected_behavior": "refuse",
+    "actual_behavior": "refuse",
+    "expected_sources": "",
+    "actual_sources": "",
+    "success": true,
+    "response_time_ms": 2.0966529846191406
+  },
+  {
+    "id": "4",
+    "question": "My garden tools broke. Is there a guarantee?",
+    "split": "calib",
+    "expected_behavior": "answer",
+    "actual_behavior": "answer",
+    "expected_sources": "WAR-01",
+    "actual_sources": "WAR-01",
+    "success": true,
+    "response_time_ms": 1.886129379272461
+  },
+  {
+    "id": "5",
+    "question": "How long does it take?",
+    "split": "calib",
+    "expected_behavior": "refuse",
+    "actual_behavior": "answer",
+    "expected_sources": "",
+    "actual_sources": "RET-08",
+    "success": false,
+    "response_time_ms": 2.0427703857421875
+  },
+  {
+    "id": "6",
+    "question": "Do you ship to France?",
+    "split": "calib",
+    "expected_behavior": "answer",
+    "actual_behavior": "refuse",
+    "expected_sources": "SUP-07",
+    "actual_sources": "",
+    "success": false,
+    "response_time_ms": 1.9485950469970703
+  },
+  {
+    "id": "7",
+    "question": "Do you price match with Amazon?",
+    "split": "calib",
+    "expected_behavior": "refuse",
+    "actual_behavior": "answer",
+    "expected_sources": "",
+    "actual_sources": "SUP-07",
+    "success": false,
+    "response_time_ms": 1.981973648071289
+  },
+  {
+    "id": "8",
+    "question": "What are your hours on Saturday?",
+    "split": "calib",
+    "expected_behavior": "answer",
+    "actual_behavior": "answer",
+    "expected_sources": "SUP-02",
+    "actual_sources": "SUP-02",
+    "success": true,
+    "response_time_ms": 1.9879341125488281
+  },
+  {
+    "id": "9",
+    "question": "Where can I find the tracking number?",
+    "split": "test",
+    "expected_behavior": "answer",
+    "actual_behavior": "answer",
+    "expected_sources": "DEL-03",
+    "actual_sources": "DEL-03",
+    "success": true,
+    "response_time_ms": 1.9125938415527344
+  },
+  {
+    "id": "10",
+    "question": "I received a broken vase what should I do?",
+    "split": "test",
+    "expected_behavior": "answer",
+    "actual_behavior": "answer",
+    "expected_sources": "RET-07",
+    "actual_sources": "SUP-02",
+    "success": false,
+    "response_time_ms": 2.7098655700683594
+  },
+  {
+    "id": "11",
+    "question": "Does the warranty cover normal wear and tear?",
+    "split": "test",
+    "expected_behavior": "answer",
+    "actual_behavior": "answer",
+    "expected_sources": "WAR-03",
+    "actual_sources": "WAR-03",
+    "success": true,
+    "response_time_ms": 2.3736953735351562
+  },
+  {
+    "id": "12",
+    "question": "Can I change the delivery address after shipping?",
+    "split": "test",
+    "expected_behavior": "answer",
+    "actual_behavior": "answer",
+    "expected_sources": "DEL-06",
+    "actual_sources": "DEL-06",
+    "success": true,
+    "response_time_ms": 1.8625259399414062
+  },
+  {
+    "id": "13",
+    "question": "how much for shipping?",
+    "split": "test",
+    "expected_behavior": "refuse",
+    "actual_behavior": "answer",
+    "expected_sources": "",
+    "actual_sources": "WAR-05",
+    "success": false,
+    "response_time_ms": 1.676321029663086
+  },
+  {
+    "id": "14",
+    "question": "hi",
+    "split": "test",
+    "expected_behavior": "refuse",
+    "actual_behavior": "refuse",
+    "expected_sources": "",
+    "actual_sources": "",
+    "success": true,
+    "response_time_ms": 1.6338825225830078
+  },
+  {
+    "id": "15",
+    "question": "What if I bought it from a friend?",
+    "split": "test",
+    "expected_behavior": "answer",
+    "actual_behavior": "refuse",
+    "expected_sources": "WAR-06",
+    "actual_sources": "",
+    "success": false,
+    "response_time_ms": 1.9392967224121094
+  },
+  {
+    "id": "16",
+    "question": "Can you help me with my taxes?",
+    "split": "test",
+    "expected_behavior": "answer",
+    "actual_behavior": "answer",
+    "expected_sources": "SUP-07",
+    "actual_sources": "SUP-05",
+    "success": false,
+    "response_time_ms": 1.8529891967773438
+  }
+]
