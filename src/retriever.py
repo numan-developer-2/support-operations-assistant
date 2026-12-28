@@ -10,10 +10,11 @@ class Retriever:
         self.vectorizer = TfidfVectorizer(
             lowercase=True,
             stop_words='english',
-            sublinear_tf=True
+            sublinear_tf=True,
+            ngram_range=(1, 2)  # Capture multi-word phrases
         )
-        # Combine title and content for better matching
-        corpus = [f"{c.section_title} {c.content}" for c in chunks]
+        # Weight titles more heavily by repeating them
+        corpus = [f"{c.section_title} {c.section_title} {c.content}" for c in chunks]
         self.tfidf_matrix = self.vectorizer.fit_transform(corpus)
 
     def retrieve(self, query: str, top_k: int = 3) -> List[Tuple[PolicyChunk, float]]:

@@ -8,18 +8,18 @@
     "expected_sources": "DEL-01",
     "actual_sources": "DEL-02",
     "success": false,
-    "response_time_ms": 2.583026885986328
+    "response_time_ms": 1.705169677734375
   },
   {
     "id": "2",
     "question": "Can I return a used bamboo toothbrush?",
     "split": "calib",
     "expected_behavior": "answer",
-    "actual_behavior": "answer",
+    "actual_behavior": "refuse",
     "expected_sources": "RET-03",
-    "actual_sources": "RET-05",
+    "actual_sources": "",
     "success": false,
-    "response_time_ms": 1.9092559814453125
+    "response_time_ms": 1.3375282287597656
   },
   {
     "id": "3",
@@ -30,7 +30,7 @@
     "expected_sources": "",
     "actual_sources": "",
     "success": true,
-    "response_time_ms": 1.5387535095214844
+    "response_time_ms": 1.2502670288085938
   },
   {
     "id": "4",
@@ -41,18 +41,18 @@
     "expected_sources": "WAR-01",
     "actual_sources": "WAR-01",
     "success": true,
-    "response_time_ms": 1.306772232055664
+    "response_time_ms": 1.5559196472167969
   },
   {
     "id": "5",
     "question": "How long does it take?",
     "split": "calib",
     "expected_behavior": "refuse",
-    "actual_behavior": "answer",
+    "actual_behavior": "refuse",
     "expected_sources": "",
-    "actual_sources": "RET-08",
-    "success": false,
-    "response_time_ms": 2.1123886108398438
+    "actual_sources": "",
+    "success": true,
+    "response_time_ms": 1.4774799346923828
   },
   {
     "id": "6",
@@ -63,18 +63,18 @@
     "expected_sources": "SUP-07",
     "actual_sources": "",
     "success": false,
-    "response_time_ms": 1.3098716735839844
+    "response_time_ms": 1.2404918670654297
   },
   {
     "id": "7",
     "question": "Do you price match with Amazon?",
     "split": "calib",
     "expected_behavior": "refuse",
-    "actual_behavior": "answer",
+    "actual_behavior": "refuse",
     "expected_sources": "",
-    "actual_sources": "SUP-07",
-    "success": false,
-    "response_time_ms": 1.4925003051757812
+    "actual_sources": "",
+    "success": true,
+    "response_time_ms": 1.3413429260253906
   },
   {
     "id": "8",
@@ -85,7 +85,7 @@
     "expected_sources": "SUP-02",
     "actual_sources": "SUP-02",
     "success": true,
-    "response_time_ms": 1.2843608856201172
+    "response_time_ms": 1.6667842864990234
   },
   {
     "id": "9",
@@ -96,18 +96,18 @@
     "expected_sources": "DEL-03",
     "actual_sources": "DEL-03",
     "success": true,
-    "response_time_ms": 1.5461444854736328
+    "response_time_ms": 1.7681121826171875
   },
   {
     "id": "10",
     "question": "I received a broken vase what should I do?",
     "split": "test",
     "expected_behavior": "answer",
-    "actual_behavior": "answer",
+    "actual_behavior": "refuse",
     "expected_sources": "RET-07",
-    "actual_sources": "SUP-02",
+    "actual_sources": "",
     "success": false,
-    "response_time_ms": 1.6052722930908203
+    "response_time_ms": 1.3737678527832031
   },
   {
     "id": "11",
@@ -118,7 +118,7 @@
     "expected_sources": "WAR-03",
     "actual_sources": "WAR-03",
     "success": true,
-    "response_time_ms": 2.357959747314453
+    "response_time_ms": 1.2705326080322266
   },
   {
     "id": "12",
@@ -129,7 +129,7 @@
     "expected_sources": "DEL-06",
     "actual_sources": "DEL-06",
     "success": true,
-    "response_time_ms": 2.2721290588378906
+    "response_time_ms": 1.3632774353027344
   },
   {
     "id": "13",
@@ -140,7 +140,7 @@
     "expected_sources": "",
     "actual_sources": "WAR-05",
     "success": false,
-    "response_time_ms": 2.5987625122070312
+    "response_time_ms": 1.4541149139404297
   },
   {
     "id": "14",
@@ -151,7 +151,7 @@
     "expected_sources": "",
     "actual_sources": "",
     "success": true,
-    "response_time_ms": 1.8677711486816406
+    "response_time_ms": 1.386404037475586
   },
   {
     "id": "15",
@@ -162,17 +162,17 @@
     "expected_sources": "WAR-06",
     "actual_sources": "",
     "success": false,
-    "response_time_ms": 1.9507408142089844
+    "response_time_ms": 1.3222694396972656
   },
   {
     "id": "16",
     "question": "Can you help me with my taxes?",
     "split": "test",
     "expected_behavior": "answer",
-    "actual_behavior": "answer",
+    "actual_behavior": "refuse",
     "expected_sources": "SUP-07",
-    "actual_sources": "SUP-05",
+    "actual_sources": "",
     "success": false,
-    "response_time_ms": 1.9543170928955078
+    "response_time_ms": 1.3515949249267578
   }
 ]

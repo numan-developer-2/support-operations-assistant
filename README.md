@@ -1,6 +1,6 @@
 # 🌿 EcoHome Haven Support Assistant
 
-[![CI Consistency Check](https://github.com/numan-developer-2/support-operations-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/numan-developer-2/support-operations-assistant/actions/workflows/ci.yml)
+[![CI](https://github.com/numan-developer-2/support-operations-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/numan-developer-2/support-operations-assistant/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -75,6 +75,7 @@ pip install -r requirements.txt
 
 | Metric | Measured Result | Benchmark |
 | :--- | :--- | :--- |
+| **Retrieval Accuracy (Calib)** | 62.5% | Improved Baseline |
 | **Retrieval Accuracy (Test)** | 50.0% | Baseline TF-IDF |
 | **Order Lookup Correctness** | 100% | Target 100% |
 | **Average Response Time** | ~2.0ms | < 500ms Target |
@@ -85,13 +86,14 @@ pip install -r requirements.txt
 ## 🏗️ Architecture & Workflow
 
 ```mermaid
-graph TD
-    A[Support Agent] --> B[Streamlit UI]
-    B --> C[PolicyQA Engine]
-    B --> D[Order Lookup Service]
-    C --> E[TF-IDF Retriever]
-    E --> F[Policy Store / Markdown]
-    D --> G[Orders JSON / Database]
+graph LR
+    Agent[Support Agent] --> UI[Streamlit UI]
+    UI --> QA[PolicyQA Engine]
+    UI --> Orders[Order Service]
+    QA --> Retriever[TF-IDF Retriever]
+    Retriever --> Store[Policy Store]
+    Store --> Docs[Markdown Policies]
+    Orders --> DB[Orders JSON]
 ```
 
 ---
