@@ -22,6 +22,38 @@ def test_retriever_top_1():
     assert len(res) > 0
     assert res[0][0].id == "DEL-01"
 
+def test_retriever_relevance():
+    chunks = load_policies(POLICIES_DIR)
+    retriever = Retriever(chunks)
+    # Testing multiple queries for baseline relevance
+    test_cases = [
+        ("return process", "RET-05"),
+        ("guarantee period", "WAR-01"),
+        ("working hours", "SUP-02"),
+        ("Shipping Zones", "DEL-01")
+    ]
+    for query, expected_id in test_cases:
+        res = retriever.retrieve(query, top_k=3)
+        top_ids = [r[0].id for r in res]
+        assert expected_id in top_ids, f"Expected {expected_id} in top-3 for '{query}'"
+
+def test_qa_grounding():
+    from src.policy_qa import PolicyQA
+    chunks = load_policies(POLICIES_DIR)
+    retriever = Retriever(chunks)
+    qa = PolicyQA(retriever)
+    
+    # Test Answerable
+    res = qa.ask("What are your support hours on Saturday?")
+    assert res.status == "answered"
+    assert "10:00 - 16:00" in res.answer
+    assert "SUP-02" in res.source_ids
+    
+    # Test Refusal (truly random query)
+    res = qa.ask("How do I bake a cake?")
+    assert res.status == "refused_threshold"
+    assert "escalate" in res.answer.lower()
+
 def test_order_lookup_all_25():
     import json
     with open(DATA_DIR / "orders.json", "r", encoding="utf-8") as f:

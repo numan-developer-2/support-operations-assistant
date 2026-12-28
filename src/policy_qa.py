@@ -31,29 +31,30 @@ class PolicyQA:
                 response_time_ms=(time.time() - start_time) * 1000
             )
 
-        results = self.retriever.retrieve(question, top_k=TOP_K)
-        
-        if not results or results[0][1] < THRESHOLD:
-            return QAResult(
-                answer="I'm sorry, I couldn't find a specific policy to answer your question. Would you like me to escalate this to a human agent?",
-                status="refused_threshold",
-                source_ids=[],
-                scores=[r[1] for r in results] if results else [],
-                response_time_ms=(time.time() - start_time) * 1000
-            )
-
-        # Basic ambiguity check (top two scores very close and both above threshold)
-        if len(results) > 1 and results[0][1] - results[1][1] < 0.05 and results[0][1] < 0.4:
-            # We'll still answer but mark it
-            pass
-
         if ANSWER_MODE == "extractive":
-            # For Part 1, we just return the best chunk's content
+            results = self.retriever.retrieve(question, top_k=TOP_K)
+            
+            if not results or results[0][1] < THRESHOLD:
+                return QAResult(
+                    answer="I'm sorry, I couldn't find a specific policy to answer your question accurately. To ensure you get the right information, would you like me to escalate this to a senior support specialist?",
+                    status="refused_threshold",
+                    source_ids=[],
+                    scores=[r[1] for r in results] if results else [],
+                    response_time_ms=(time.time() - start_time) * 1000
+                )
+
+            # Get the best match
             best_chunk, score = results[0]
-            answer = f"{best_chunk.content}\n\nSource: [{best_chunk.id}]"
+            
+            # Format the answer professionally
+            formatted_answer = (
+                f"**Policy Excerpt:**\n\n"
+                f"{best_chunk.content}\n\n"
+                f"*Source: {best_chunk.title} - {best_chunk.section_title} [{best_chunk.id}]*"
+            )
             
             return QAResult(
-                answer=answer,
+                answer=formatted_answer,
                 status="answered",
                 source_ids=[best_chunk.id],
                 scores=[score],

@@ -1,10 +1,10 @@
 # Acceptance Report
 ## Split: calib
 - **Success Rate:** 3/8 (37.5%)
-- **Avg Response Time:** 2.02ms
+- **Avg Response Time:** 1.69ms
 ## Split: test
 - **Success Rate:** 4/8 (50.0%)
-- **Avg Response Time:** 2.00ms
+- **Avg Response Time:** 2.02ms
 
 ## Order Lookup
 - **Correctness:** 25/25 (100%)

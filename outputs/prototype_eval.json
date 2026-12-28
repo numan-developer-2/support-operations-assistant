@@ -8,7 +8,7 @@
     "expected_sources": "DEL-01",
     "actual_sources": "DEL-02",
     "success": false,
-    "response_time_ms": 2.1648406982421875
+    "response_time_ms": 2.583026885986328
   },
   {
     "id": "2",
@@ -19,7 +19,7 @@
     "expected_sources": "RET-03",
     "actual_sources": "RET-05",
     "success": false,
-    "response_time_ms": 2.068758010864258
+    "response_time_ms": 1.9092559814453125
   },
   {
     "id": "3",
@@ -30,7 +30,7 @@
     "expected_sources": "",
     "actual_sources": "",
     "success": true,
-    "response_time_ms": 2.0966529846191406
+    "response_time_ms": 1.5387535095214844
   },
   {
     "id": "4",
@@ -41,7 +41,7 @@
     "expected_sources": "WAR-01",
     "actual_sources": "WAR-01",
     "success": true,
-    "response_time_ms": 1.886129379272461
+    "response_time_ms": 1.306772232055664
   },
   {
     "id": "5",
@@ -52,7 +52,7 @@
     "expected_sources": "",
     "actual_sources": "RET-08",
     "success": false,
-    "response_time_ms": 2.0427703857421875
+    "response_time_ms": 2.1123886108398438
   },
   {
     "id": "6",
@@ -63,7 +63,7 @@
     "expected_sources": "SUP-07",
     "actual_sources": "",
     "success": false,
-    "response_time_ms": 1.9485950469970703
+    "response_time_ms": 1.3098716735839844
   },
   {
     "id": "7",
@@ -74,7 +74,7 @@
     "expected_sources": "",
     "actual_sources": "SUP-07",
     "success": false,
-    "response_time_ms": 1.981973648071289
+    "response_time_ms": 1.4925003051757812
   },
   {
     "id": "8",
@@ -85,7 +85,7 @@
     "expected_sources": "SUP-02",
     "actual_sources": "SUP-02",
     "success": true,
-    "response_time_ms": 1.9879341125488281
+    "response_time_ms": 1.2843608856201172
   },
   {
     "id": "9",
@@ -96,7 +96,7 @@
     "expected_sources": "DEL-03",
     "actual_sources": "DEL-03",
     "success": true,
-    "response_time_ms": 1.9125938415527344
+    "response_time_ms": 1.5461444854736328
   },
   {
     "id": "10",
@@ -107,7 +107,7 @@
     "expected_sources": "RET-07",
     "actual_sources": "SUP-02",
     "success": false,
-    "response_time_ms": 2.7098655700683594
+    "response_time_ms": 1.6052722930908203
   },
   {
     "id": "11",
@@ -118,7 +118,7 @@
     "expected_sources": "WAR-03",
     "actual_sources": "WAR-03",
     "success": true,
-    "response_time_ms": 2.3736953735351562
+    "response_time_ms": 2.357959747314453
   },
   {
     "id": "12",
@@ -129,7 +129,7 @@
     "expected_sources": "DEL-06",
     "actual_sources": "DEL-06",
     "success": true,
-    "response_time_ms": 1.8625259399414062
+    "response_time_ms": 2.2721290588378906
   },
   {
     "id": "13",
@@ -140,7 +140,7 @@
     "expected_sources": "",
     "actual_sources": "WAR-05",
     "success": false,
-    "response_time_ms": 1.676321029663086
+    "response_time_ms": 2.5987625122070312
   },
   {
     "id": "14",
@@ -151,7 +151,7 @@
     "expected_sources": "",
     "actual_sources": "",
     "success": true,
-    "response_time_ms": 1.6338825225830078
+    "response_time_ms": 1.8677711486816406
   },
   {
     "id": "15",
@@ -162,7 +162,7 @@
     "expected_sources": "WAR-06",
     "actual_sources": "",
     "success": false,
-    "response_time_ms": 1.9392967224121094
+    "response_time_ms": 1.9507408142089844
   },
   {
     "id": "16",
@@ -173,6 +173,6 @@
     "expected_sources": "SUP-07",
     "actual_sources": "SUP-05",
     "success": false,
-    "response_time_ms": 1.8529891967773438
+    "response_time_ms": 1.9543170928955078
   }
 ]
