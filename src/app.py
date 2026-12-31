@@ -56,10 +56,33 @@ with col2:
 
 st.markdown("---")
 
+# Initialize session state for tracking
+if 'search_history' not in st.session_state:
+    st.session_state.search_history = []
+if 'total_queries' not in st.session_state:
+    st.session_state.total_queries = 0
+if 'avg_response_time' not in st.session_state:
+    st.session_state.avg_response_time = 0.0
+
 # Sidebar Configuration
 with st.sidebar:
     st.header("⚙️ Configuration")
     st.info("💡 **Prototype Mode**\nInternal operations tool for testing policy grounding and order access.")
+    st.divider()
+    
+    st.markdown("### 📊 Session Stats")
+    s_col1, s_col2 = st.columns(2)
+    with s_col1:
+        st.metric("Queries", st.session_state.total_queries)
+    with s_col2:
+        st.metric("Avg Latency", f"{st.session_state.avg_response_time:.1f}ms")
+    
+    if st.session_state.search_history:
+        st.divider()
+        st.markdown("### 🕒 Recent Activity")
+        for item in st.session_state.search_history[-5:][::-1]:
+            st.caption(f"Q: {item['query'][:30]}...")
+
     st.divider()
     st.write(f"**Mode:** `{ANSWER_MODE.upper()}`")
     st.write(f"**Grounding Threshold:** `{THRESHOLD}`")
@@ -79,6 +102,14 @@ with tab1:
     if question:
         with st.spinner("Analyzing knowledge base..."):
             result = qa_system.ask(question)
+            
+            # Update session state metrics
+            st.session_state.total_queries += 1
+            st.session_state.avg_response_time = (
+                (st.session_state.avg_response_time * (st.session_state.total_queries - 1) + result.response_time_ms) 
+                / st.session_state.total_queries
+            )
+            st.session_state.search_history.append({"query": question, "status": result.status})
             
             if result.status == "answered":
                 st.markdown("### ✅ Verified Response")
